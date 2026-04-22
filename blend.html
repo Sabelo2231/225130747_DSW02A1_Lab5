@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mr. Surname Blender</title>
+    <link  rel="stylesheet" href="blend.css">
+
+   
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Mr. Surname Blender</h1>
+
+
+        
+        <div class="row">
+            <div class="labelBox">Surname</div>
+
+            <input id="surname" type="text">
+        </div>
+
+
+
+        <!-- Font + Color -->
+        <div class="row">
+
+            <div class="labelText">Font</div>
+
+            <select id="font">
+                <option value="Arial">Arial</option>
+                <option value="Verdana">Verdana</option>
+                <option value="Times New Roman">Times New Roman</option>
+                <option value="Comic Sans MS">Comic Sans MS</option>
+            </select>
+
+
+            <select id="color">
+                <option value="black">Black</option>
+                <option value="red">Red</option>
+                <option value="blue">Blue</option>
+                <option value="green">Green</option>
+            </select>
+
+        </div>
+
+
+
+        <!-- Position -->
+        <div class="row">
+
+            <div class="labelText">Position</div>
+
+            <div class="radio-group">
+
+                <label>
+                    <input id="sequential" name="pos" type="radio" checked>
+                    Sequential
+                </label>
+
+
+                <label>
+                    <input id="random" name="pos" type="radio">
+                    Random
+                </label>
+
+
+                <label>
+                    <input id="reverse" name="pos" type="radio">
+                    Reverse
+                </label>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Blend Button -->
+        <div class="row">
+
+            <div class="labelText">Go</div>
+
+            <button class="blend" onclick="blendSurname()">
+                Blend Now
+            </button>
+
+        </div>
+
+
+
+        <!-- Output Area -->
+        <div id="output"></div>
+
+
+    </div>
+
+
+
+    <script src="blend.js">
+    </script>
+</body>
+
+</html>

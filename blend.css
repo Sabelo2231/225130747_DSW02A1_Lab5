@@ -1,0 +1,88 @@
+body {
+            background: #efefef;
+            font-family: Arial;
+        }
+
+        .container {
+            width: 700px;
+            margin: 50px auto;
+        }
+
+        h1 {
+            width: 320px;
+            margin: auto;
+            text-align: center;
+            border: 4px solid black;
+            background: white;
+            padding: 8px;
+        }
+
+        .row {
+            margin-top: 18px;
+            display: flex;
+            align-items: center;
+        }
+
+        .labelBox {
+            width: 170px;
+            border: 4px solid black;
+            background: white;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            padding: 5px;
+            margin-right: 10px;
+        }
+
+        .labelText {
+            width: 170px;
+            font-size: 22px;
+            padding-left: 40px;
+        }
+
+        #surname {
+            width: 250px;
+            height: 30px;
+            font-size: 18px;
+        }
+
+        select {
+            font-size: 18px;
+            padding: 5px;
+        }
+
+        #color {
+            margin-left: 80px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        button.blend {
+            background: #78b94b;
+            color: white;
+            border: none;
+            font-size: 22px;
+            padding: 10px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        #output {
+            position: relative;
+            width: 370px;
+            height: 230px;
+            margin-top: 25px;
+            margin-left: 180px;
+            border: 2px solid orange;
+            background: white;
+            overflow: auto;
+        }
+
+        .letter {
+            position: absolute;
+            font-size: 24px;
+        }
